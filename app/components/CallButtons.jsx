@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 import { faPhone } from "@fortawesome/free-solid-svg-icons";
 
-export default function CallButtons({ serviceName = "استفسار عام" }) {
+export default function CallButtons({ serviceName = "خدماتكم" }) {
   const phone = "01002278518"; // رقم الهاتف الرئيسي
 
   const message = encodeURIComponent(

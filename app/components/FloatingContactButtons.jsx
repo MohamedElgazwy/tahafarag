@@ -7,7 +7,7 @@ import { faPhone } from "@fortawesome/free-solid-svg-icons";
 export default function FloatingContactButtons({
   serviceName = "خدمات التخليص الحكومي",
 }) {
-  const phoneNumber = "01002278518"; 
+  const phoneNumber = "01124991876"; 
 
   const whatsappMessage = `مرحباً مكتب طه فراج 👋\nأود الاستفسار عن: *${serviceName}*`;
   const whatsappLink = `https://wa.me/2${phoneNumber}?text=${encodeURIComponent(
