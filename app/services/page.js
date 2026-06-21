@@ -83,7 +83,7 @@ export default function ServicesPage() {
 
                 {/* WhatsApp Button for specific service */}
                 <a
-                  href={`https://wa.me/201002278518?text=${encodeURIComponent(`مرحباً مكتب طه فراج، أود الاستفسار عن خدمة: ${service.title}`)}`}
+                  href={`https://wa.me/201124991876?text=${encodeURIComponent(`مرحباً مكتب طه فراج، أود الاستفسار عن خدمة: ${service.title}`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-blue-700 font-bold hover:text-amber-600 transition-colors mt-auto w-full border-t border-slate-100 pt-4 text-sm"

@@ -59,11 +59,11 @@ export default function Navbar() {
           ))}
           
           <a 
-            href="tel:01002278518" 
+            href="tel:01124991876" 
             className="bg-blue-950 hover:bg-blue-800 text-white px-5 py-2 rounded-lg transition-colors font-bold shadow-md"
             dir="ltr"
           >
-            0100 227 8518
+            0112 499 1876
           </a>
         </div>
 
@@ -117,11 +117,11 @@ export default function Navbar() {
                 </Link>
               ))}
               <a 
-                href="tel:01002278518" 
+                href="tel:01124991876" 
                 className="mt-2 text-center bg-blue-950 text-white px-4 py-3 rounded-lg font-bold shadow-md"
                 dir="ltr"
               >
-                0100 227 8518
+                0112 499 1876
               </a>
             </div>
           </motion.div>

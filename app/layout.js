@@ -51,7 +51,7 @@ export default function RootLayout({ children }) {
         {children}
         <Footer />
         
-        <FloatingContactButtons phone="01002278518" serviceName="خدماتكم" />
+        <FloatingContactButtons phone="01124991876" serviceName="خدماتكم" />
 
         {/* سكيما البيزنس المحلي لتعزيز محركات البحث */}
         <Script

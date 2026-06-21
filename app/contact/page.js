@@ -99,8 +99,8 @@ export default function ContactPage() {
               </div>
               <h3 className="text-xl font-bold text-slate-900 mb-4">خدمة واتساب</h3>
               <div className="space-y-2 text-slate-600 font-bold">
-                <a href="https://wa.me/201002278518" target="_blank" rel="noopener noreferrer" className="block hover:text-green-600 transition" dir="ltr">
-                  0100 227 8518
+                <a href="https://wa.me/201124991876" target="_blank" rel="noopener noreferrer" className="block hover:text-green-600 transition" dir="ltr">
+                  0112 499 1876
                 </a>
               </div>
               <p className="text-sm text-slate-500 mt-3">متاح لإرسال المستندات والاستفسارات</p>

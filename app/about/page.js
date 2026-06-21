@@ -86,7 +86,7 @@ export default function AboutPage() {
               </div>
             </div>
            <Link 
-              href={`https://wa.me/201002278518?text=${encodeURIComponent("مرحباً مكتب طه فراج، لدي استفسار بخصوص الأوراق والخدمات الحكومية.")}`}
+              href={`https://wa.me/201124991876?text=${encodeURIComponent("مرحباً مكتب طه فراج، لدي استفسار بخصوص الأوراق والخدمات الحكومية.")}`}
               target="_blank"
               rel="noopener noreferrer"
               className="bg-amber-500 hover:bg-amber-600 text-blue-950 font-bold px-8 py-3 rounded-lg transition shrink-0 whitespace-nowrap shadow-md"

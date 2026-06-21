@@ -48,7 +48,7 @@ export default function Home() {
             </p>
 {/* no thing */}
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-18">
-              <CallButtons phone="01002278518" serviceName="استفسار عن خدمة حكومية" />
+              <CallButtons phone="01124991876" serviceName="استفسار عن خدمة حكومية" />
             </div>
           </div>
         </div>
