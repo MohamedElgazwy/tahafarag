@@ -3,7 +3,9 @@ import {
   faEnvelope, 
   faLocationDot, 
   faPhone, 
-  faClock 
+  faClock,
+  faWallet,
+  faMoneyBillTransfer
 } from "@fortawesome/free-solid-svg-icons";
 import { faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 import Link from "next/link";
@@ -50,7 +52,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* العمود الثالث: بيانات التواصل */}
+        {/* العمود الثالث: بيانات التواصل وطرق الدفع */}
         <div className="space-y-6">
           <h3 className="text-xl font-bold text-amber-500 mb-6 border-b border-blue-800 pb-2">تواصل معنا</h3>
           
@@ -71,8 +73,9 @@ export default function Footer() {
             </a>
           </div>
 
-          <div className="pt-4 flex flex-col gap-3 max-w-xs ">
-            <a 
+          {/* أزرار الاتصال */}
+          <div className="pt-2 flex flex-col gap-3 max-w-xs">
+             <a 
               href="tel:01002278518" 
               className="flex items-center justify-center gap-2 bg-blue-800 hover:bg-blue-700 text-white font-bold py-2.5 px-6 rounded-lg shadow-sm transition dir-ltr border border-blue-700"
             >
@@ -88,8 +91,39 @@ export default function Footer() {
               <span dir="ltr">0112 499 1876</span>
             </a>
           </div>
-        </div>
 
+          {/* قسم طرق الدفع الجديد */}
+          <div className="pt-4 mt-6 border-t border-blue-800 max-w-xs">
+            <h4 className="text-md font-bold text-amber-500 mb-4 flex items-center gap-2">
+              <FontAwesomeIcon icon={faMoneyBillTransfer} />
+              طرق الدفع المتاحة
+            </h4>
+            <div className="space-y-3">
+              {/* فودافون كاش */}
+              <div className="flex items-center gap-3 bg-blue-900/50 p-3 rounded-lg border border-blue-800">
+                <div className="w-8 h-8 rounded-full bg-red-600 flex items-center justify-center text-white shrink-0 shadow-sm">
+                  <FontAwesomeIcon icon={faWallet} className="text-sm" />
+                </div>
+                <div>
+                  <p className="text-sm font-bold text-white">ڤودافون كاش</p>
+                  <p className="text-xs text-blue-200" dir="ltr">0100 227 8518</p>
+                </div>
+              </div>
+
+              {/* اتصالات كاش / انستاباي */}
+              <div className="flex items-center gap-3 bg-blue-900/50 p-3 rounded-lg border border-blue-800">
+                <div className="w-8 h-8 rounded-full bg-green-600 flex items-center justify-center text-white shrink-0 shadow-sm">
+                  <FontAwesomeIcon icon={faWallet} className="text-sm" />
+                </div>
+                <div>
+                  <p className="text-sm font-bold text-white">اتصالات كاش / انستاباي</p>
+                  <p className="text-xs text-blue-200" dir="ltr">0112 499 1876</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
 
       {/* شريط الحقوق السفلي */}
